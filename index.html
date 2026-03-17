@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Мини-игра: Герой против зомби</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-wrapper">
+    <h1>Герой против зомби</h1>
+
+    <div class="hud">
+      <span>Убито зомби: <strong id="score">0</strong></span>
+      <span id="hint">A/D или ←/→: движение | Пробел: прыжок | F/Enter: выстрел</span>
+    </div>
+
+    <div id="game" class="game">
+      <div id="player" class="player" aria-label="Игрок"></div>
+      <!-- Элементы зомби и пули добавляются через JavaScript -->
+    </div>
+
+    <div id="gameOverPanel" class="overlay hidden" role="alert">
+      <h2>Game Over</h2>
+      <p>Зомби тебя поймали.</p>
+      <button id="restartBtn" type="button">Restart</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
